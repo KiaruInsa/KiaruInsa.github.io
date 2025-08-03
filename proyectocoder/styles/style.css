@@ -1,0 +1,135 @@
+
+:root{
+  --primary:#00529b;
+  --dark:#1a1a1a;
+  --light:#fafafa;
+  --accent:#d0e8f2;
+}
+
+
+*{box-sizing:border-box;margin:0;padding:0;}
+body{
+  font-family:'Roboto',sans-serif;
+  background-color:var(--light);
+  color:#333;
+  line-height:1.6;
+}
+img{max-width:100%;display:block;}
+a{text-decoration:none;}
+
+
+header{
+  background-color:var(--dark);
+  color:#fff;
+}
+.contenedor-header{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  max-width:1200px;
+  margin:auto;
+  padding:1rem;
+}
+.logo{height:50px;}
+.logo-titulo{
+  display:flex;
+  align-items:center;
+  gap:1rem;
+}
+.titulo-sitio{font-size:1.8rem;margin:0;}
+
+
+.menu{
+  list-style:none;
+  display:flex;
+  gap:1.5rem;
+}
+.menu li a{color:#fff;font-weight:700;}
+.menu li a:hover{text-decoration:underline;}
+
+
+.bienvenida{
+  text-align:center;
+  padding:3rem 1rem;
+  background-color:#e3f2fd;
+}
+.bienvenida img{
+   margin-top:2rem;
+  width:100%;
+  max-width:700px;
+  border-radius:10px;
+  display:block;     
+  margin-left:auto;
+  margin-right:auto;
+}
+.bienvenida .btn-primary{margin-top:1.5rem;}
+
+
+.historia-actualidad{
+  display:flex;
+  flex-direction:column;
+  gap:2rem;
+  padding:2rem 1rem;
+  max-width:900px;
+  margin:auto;
+}
+.historia-actualidad article h2{color:var(--primary);}
+
+
+.destacados{
+  display:flex;
+  flex-wrap:wrap;
+  justify-content:center;
+  justify-items: center;
+  gap: 0.5rem;
+  padding:2rem 1rem;
+}
+.articulo{
+  background-color:#fff;
+  padding:1rem;
+  border-radius:8px;
+  width:100%;
+  max-width:300px;
+  box-shadow:0 2px 5px rgba(0,0,0,.1);
+  text-align:center;
+}
+.articulo h2{color:var(--primary);}
+.articulo img{border-radius:8px;margin-bottom:1rem;}
+
+
+.cierre{
+  background-color:var(--accent);
+  padding:2rem 1rem;
+  text-align:center;
+}
+
+
+footer{
+  background-color:var(--dark);
+  color:#fff;
+  text-align:center;
+  padding:1rem;
+  font-size:.9rem;
+}
+
+
+.btn-primary{
+  --bs-btn-bg:var(--primary);
+  --bs-btn-border-color:var(--primary);
+}
+.btn-primary:hover,
+.btn-primary:focus{
+  background-color:darken(var(--primary),5%);
+  border-color:darken(var(--primary),5%);
+}
+
+
+@media(min-width:768px){
+  .destacados{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+  }
+} 
+
+
+.mt-4{margin-top:1.5rem;}
